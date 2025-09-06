@@ -1,21 +1,19 @@
 # 📂 Talk To Me Wiki
 
+- [🏠 Home](Home)
+
 <details open>
-  <summary>🏠 [Home](Home)</summary>
-  <br>
+  <summary>📌 Issues</summary>
 
-  <details>
-    <summary>📌 Issues</summary>
+  - [7월 5주차: DB 구조 변경, 버그 수정](Multimodal-MongoDB-RAG-System)
 
-    - [7월 5주차 이슈](Multimodal-MongoDB-RAG-System)
 
-  </details>
+</details>
 
-  <details>
-    <summary>📖 Study</summary>
+<details open>
+  <summary>📖 Study</summary>
 
-    - [DBMS 조사](DBMS-Study)
+  - [DBMS 조사 (RDBMS, NoSQL, AI 특화 DB)](DBMS-Study)
 
-  </details>
 
 </details>
