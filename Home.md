@@ -1,6 +1,14 @@
-Welcome to the KGAF_LLM_STUDY_1 wiki!
+# 📚 Talk To Me Wiki
+
+프로젝트 관련 기록과 정리를 모아둔 공간입니다.  
 
 
-안녕 시험 삼아서 해 보는거야.
+---
 
-<link> sdlkjfalsjd  </link>
+## 📌 목차
+
+- [이슈](Issues)  
+  프로젝트 진행 중 발생한 문제, 개선 아이디어, 토론 내용을 정리합니다.
+
+- [스터디](Study)  
+  RAG, LLM, 멀티모달 관련 기술 스터디 및 참고 자료를 정리합니다.
